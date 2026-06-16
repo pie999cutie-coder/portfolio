@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Web Developer Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --glass: rgba(255, 255, 255, 0.05);
+            --border: rgba(255, 255, 255, 0.1);
+            --accent: #38bdf8;
+            --text: #f8fafc;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .cta-btn {
+            padding: 15px 40px;
+            background: var(--accent);
+            color: var(--bg);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s transform ease, 0.3s box-shadow;
+            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+        }
+
+        .cta-btn:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 15px 25px rgba(56, 189, 248, 0.5);
+        }
+
+        /* Portfolio Grid */
+        .section-title { text-align: center; margin: 80px 0 30px 0; font-size: 2.2rem; }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 0 10%;
+            margin-bottom: 100px;
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 25px;
+            transition: 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .tags { margin-bottom: 20px; }
+
+        .tag {
+            font-size: 0.8rem;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            padding: 3px 10px;
+            border-radius: 50px;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        .project-link {
+            display: inline-block;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s color;
+        }
+
+        .project-link:hover {
+            color: var(--accent);
+        }
+
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section: Focused on Getting You Hired -->
+    <section class="hero">
+        <h1 class="reveal">Turning Bright Ideas Into <br> High-Converting Websites.</h1>
+        <p class="reveal" style="margin-bottom: 30px; opacity: 0.8; font-size: 1.2rem;">Expert Frontend Layouts & Responsive Web Architecture</p>
+        <!-- REPLACE THE URL BELOW WITH YOUR ACTUAL FIVERR GIG LINK -->
+        <a href="https://www.fiverr.com/s/99VPelD" target="_blank" class="cta-btn reveal">Let's Build Your Website</a>
+    </section>
+
+    <h2 class="section-title">Featured Work</h2>
+
+    <div class="portfolio-grid">
+        
+        <!-- Project 1: Your Car Showroom Website -->
+        <div class="card reveal">
+            <div>
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=500" alt="Luxury Car Showroom Project">
+                <h3 style="margin-bottom: 10px;">Responsive Luxury Car Showroom</h3>
+                <p style="margin-bottom: 15px; opacity: 0.7; line-height: 1.5;">A premium web layout designed for high-end luxury vehicle browsing. Features interactive galleries, custom CSS styling, and flawless responsiveness across mobile and desktop devices.</p>
+                <div class="tags">
+                    <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Java</span>
+                </div>
+            </div>
+            <!-- REPLACE THE URL BELOW WITH YOUR CAR SHOWROOM NETLIFY LINK -->
+            <a href="https://piecarshowroom.netlify.app/" target="_blank" class="project-link">View Live Project ↗</a>
+        </div>
+
+        <!-- Project 2: Business Landing Page -->
+        <div class="card reveal">
+            <div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500" alt="Agency UI Project">
+                <h3 style="margin-bottom: 10px;">Modern Corporate Landing Page</h3>
+                <p style="margin-bottom: 15px; opacity: 0.7; line-height: 1.5;">A conversion-focused landing page template engineered for quick loading speeds, optimal UI layouts, and seamless scroll transitions.</p>
+                <div class="tags">
+                    <span class="tag">UI/UX</span><span class="tag">CSS Variables</span><span class="tag">Smooth Scroll</span>
+                </div>
+            </div>
+            <a href="#" class="project-link">Template Preview ↗</a>
+        </div>
+
+    </div>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>
